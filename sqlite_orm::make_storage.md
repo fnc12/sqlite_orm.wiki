@@ -10,7 +10,7 @@ Creates storage object for further interacting with your sqlite3 database.
 Database file name.
 
 (2) `tables`
-Tables pack you need to manage by library.
+Tables pack you need to be managed by library.
 
 # Return value
 
