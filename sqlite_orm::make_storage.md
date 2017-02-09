@@ -10,7 +10,7 @@ Creates storage object for further interacting with your sqlite3 database.
 Database file name.
 
 (2) `tables`
-Tables pack you need to be managed by library.
+Tables pack you need to be managed by library created with [[make_column|sqlite_orm::make_column]].
 
 # Return value
 
