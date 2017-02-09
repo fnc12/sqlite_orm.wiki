@@ -4,3 +4,4 @@
 
 # Functions
 
+[[make_storage|sqlite_orm::make_storage]]
