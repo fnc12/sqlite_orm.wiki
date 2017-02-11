@@ -2,6 +2,6 @@
 
 # Functions
 
-- [[make_storage|sqlite_orm::make_storage]]
-- [[make_table|sqlite_orm::make_table]]
-- [[make_column|sqlite_orm::make_column]]
+- [[make_storage|make_storage]]
+- [[make_table|make_table]]
+- [[make_column|make_column]]
