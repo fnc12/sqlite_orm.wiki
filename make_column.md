@@ -13,7 +13,7 @@ Column name from database.
 Member pointer mapped to this column. Example: `&User::id`.
 
 (3) `options`
-Extra options used to specify column more precisely. For example: [[primary_key|sqlite_orm::primary_key]], [[autoincrement|sqlite_orm::autoincrement]] and [[default_value|sqlite_orm::default_value]].
+Extra options used to specify column more precisely. For example: [[primary_key|primary_key]], [[autoincrement|autoincrement]] and [[default_value|default_value]].
 
 # Return value
 
