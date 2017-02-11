@@ -2,7 +2,7 @@
 template<class O, class T, class ...Op>
 column_t<O, T, Op...> make_column(const std::string &name, T O::*m, Op ...options);
 ```
-Creates column objects used as [[make_table|sqlite_orm::make_table]] function argument.
+Creates column objects used as [[make_table|make_table]] function argument.
 
 # Parameters
 
