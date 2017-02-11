@@ -1,7 +1,11 @@
-`sqlite_orm` is a powerful lightweight sqlite3 ORM library for C++14.
+`sqlite_orm` is a powerful lightweight sqlite3 ORM library for C++14. All library classes and functions are located behind `sqlite_orm` namespace. Example: `sqlite_orm::make_storage`.
 
 # Functions
 
 - [[make_storage|make_storage]]
 - [[make_table|make_table]]
 - [[make_column|make_column]]
+
+# Classes
+
+- [[storage_t|storage_t]]
