@@ -34,3 +34,7 @@ auto storage = make_storage("make_storage_example.sqlite",
                                        make_column("SALARY",
                                                    &Employee::salary)));
 ```
+
+# External links
+
+- [AUTOINCREMENT on SQLite.org](http://sqlite.org/autoinc.html) 
