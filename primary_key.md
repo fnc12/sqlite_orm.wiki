@@ -1,7 +1,7 @@
 ```
 struct primary_key;
 ```
-Class with no functionality inside used to indicate whether column is `PRIMARY KEY`.
+Class with no functionality inside used to indicate whether column is `PRIMARY KEY`. Used as argument in [[make_column|make_column]] function call.
 
 # Note
 
