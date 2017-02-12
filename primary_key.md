@@ -3,6 +3,10 @@ struct primary_key;
 ```
 Class with no functionality inside used to indicate whether column is `PRIMARY KEY`.
 
+# Note
+
+One can add more that one `primary_key` options into one table technically. If you do so CRUD functions will throw an `std::runtime_error`.
+
 # Example
 
 ```
