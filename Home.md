@@ -6,6 +6,8 @@
 - [[make_table|make_table]]
 - [[make_column|make_column]]
 
+- [[primary_key|primary_key]]
+
 # Classes
 
 - [[storage_t|storage_t]]
