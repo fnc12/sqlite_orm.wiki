@@ -5,7 +5,6 @@
 - [[make_storage|make_storage]]
 - [[make_table|make_table]]
 - [[make_column|make_column]]
-
 - [[primary_key|primary_key]]
 
 # Classes
