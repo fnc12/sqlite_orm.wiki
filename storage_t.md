@@ -10,10 +10,10 @@ Basic class used for interacting with sqlite database engine (libsqlite3). You d
 ### CRUD
 Function name |  Description
 ------------ | -------------
-[[remove|storage_t::remove]] | `DELETE * FROM` by primary key 
-[[update|storage_t::update]] | `UPDATE` by primary key
 [[get|storage_t::get]] | `SELECT * FROM` by primary key
 [[get_no_throw|storage_t::get_no_throw]] | `SELECT * FROM` by primary key without throwing an exception in not found case
+[[update|storage_t::update]] | `UPDATE` by primary key
+[[remove|storage_t::remove]] | `DELETE * FROM` by primary key 
 
 ### Non-CRUD
 Function name | Description
