@@ -43,6 +43,7 @@ Function name | Description
 [[changes|storage_t::changes]] | `sqlite3_changes`
 [[total_changes|storage_t::total_changes]] | `sqlite3_total_changes`
 [[sync_schema|storage_t::sync_schema]] | Check db schema equality and fix if something is wrong
+[[current_timestamp|storage_t::current_timestamp]] | `SELECT CURRENT_TIMESTAMP`
 
 ### Transactions
 
