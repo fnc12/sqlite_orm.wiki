@@ -52,4 +52,4 @@ storage.transaction([&] () mutable {
 });
 ```
 
-As you can see here we call [changes|storage_t::changes] member function to get removed rows amount. Without a transaction `changed` returns 0 (in case not-RAM storage).
+As you can see here we call [[changes|storage_t::changes]] member function to get removed rows amount. Without a transaction `changed` returns 0 (in case not-RAM storage).
