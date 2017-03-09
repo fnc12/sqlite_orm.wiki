@@ -8,7 +8,7 @@ Begins transaction, executes lambda `f` passed as first argument and commits or 
 
 (1) `f` 
 
-Function to be executed within a transaction. Lambda expression or function pointer can be passed. Function passed must take zero arguments and must return `bool` value which indicates whether storage should `COMMIT` or `ROLLBACK`.
+Function to be executed within a transaction. Lambda expression or function pointer can be passed. Function passed must take zero arguments and must return `bool` value which indicates whether storage should `COMMIT` or `ROLLBACK` afterwards.
 
 # Return value
 
