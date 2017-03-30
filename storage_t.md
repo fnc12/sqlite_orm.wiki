@@ -40,10 +40,11 @@ Function name | Description
 ---------------| ---------
 [[dump|storage_t::dump]] | Create a string representation of an object
 [[drop_table|storage_t::drop_table]] | `DROP TABLE table`
-[[changes|storage_t::changes]] | `sqlite3_changes`
-[[total_changes|storage_t::total_changes]] | `sqlite3_total_changes`
+[[changes|storage_t::changes]] | `sqlite3_changes()`
+[[total_changes|storage_t::total_changes]] | `sqlite3_total_changes()`
 [[sync_schema|storage_t::sync_schema]] | Check db schema equality and fix if something is wrong
 [[current_timestamp|storage_t::current_timestamp]] | `SELECT CURRENT_TIMESTAMP`
+[[last_insert_rowid|storage_t::last_insert_rowid]] | `last_insert_rowid()`
 
 ### Transactions
 
