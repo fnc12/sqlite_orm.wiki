@@ -42,12 +42,23 @@ auto storage = make_storage("tweets.sqlite",
                                                    &Tweet::date)));
 storage.sync_schema();
 
+//  remove all old tweet if they do exist
+storage.remove_all<Tweet>();
+
 auto insertedId = storage.insert(Tweet{
     -1,
     "I love sqlite_orm!",
     storage.current_timestamp(),
 });
 
-auto justInsertedTweet = storage.get<Tweet>(insertedId);
-cout << storage.dump(justInsertedTweet) << endl;
+try {
+    auto justInsertedTweet = storage.get<Tweet>(insertedId);
+    cout << storage.dump(justInsertedTweet) << endl;
+    
+    auto notExistingTweet = storage.get<Tweet>(insertedId + 1);
+    cout << "This line will never be printed out" << endl;
+    assert(0);
+}catch(sqlite_orm::not_found_exception e) {
+    cout << e.what() << endl;
+}
 ```
