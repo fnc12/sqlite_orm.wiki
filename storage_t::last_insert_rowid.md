@@ -10,7 +10,7 @@ ID of row inserted last time. Return type `int64` is defined like this `typedef 
 
 # Example
 
-```
+```c++
 #include <iostream>
 
 using std::cout;
