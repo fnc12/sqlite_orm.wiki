@@ -1,4 +1,4 @@
-```
+```c++
 template<class O, class I>
 O get(I id);
 ```
@@ -12,11 +12,11 @@ Select * by id routine. This is a basic function for CRUD get by id.
 
 # Parameters
 
-**class O** is a mapped type you expect to return. Must be specified explicitly..
+**class O** is a mapped type you expect to return. Must be specified explicitly.
 
 **class I** primary key class. Sqlite expects int as id but you can use string if you like.
 
-(1) `id` id of object you expect to return. Note that column may have any name (not "id") but it must have `PRIMARY KEY` option in the storage and in the db.
+(1) `id` id of object you expect to return. Note that column may have any name (not "id") but it must have `PRIMARY KEY` option in the storage and in the db. It is enough to specify [[primary_key|primary_key]] in [[make_column|make_column]] and call [[sync_schema|storage_t::sync_schema]] to meet this conditions.
 
 # Return value
 
