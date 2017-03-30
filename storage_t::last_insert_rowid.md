@@ -2,7 +2,7 @@
 int64 last_insert_rowid();
 ```
 
-Returns `last_insert_rowid()` function call result.
+Returns `last_insert_rowid()` function call result. Actually same value is returned during [[insert|storage_t::insert]] call but `insert` has `int` return type instead of `int64` which can be not enough sometimes.
 
 # Return value
 
