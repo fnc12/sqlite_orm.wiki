@@ -6,7 +6,7 @@ Select * by id routine. This is a basic function for CRUD get by id.
 
 # Throws
 
-`sqlite_orm::not_found_exeption` if object not found with given id.
+`sqlite_orm::not_found_exeption` if object not found with given id. If you don't like catching exceptions in that case please use [[get_no_throw|storage_t::get_no_throw]] function instead.
 
 `std::runtime_error` in case of db error
 
