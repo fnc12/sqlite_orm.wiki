@@ -94,5 +94,5 @@ Once C++17 with `std::optional` becomes stable it's gonna be added as one more n
 Once storage created it is the best time to add/extract some data to/from it. But don't forget to keep schemas synchronized. If you don't want to use any SQLite client at all just `sqlite_orm` you can just call [[sync_schema|sync_schema]] right after storage is created and it will create missing tables and fix any mismatches.
 
 # External links
-[Shell commands in SQLite](https://sqlite.org/cli.html)
-[In-memory database](https://sqlite.org/inmemorydb.html)
+- [Shell commands in SQLite](https://sqlite.org/cli.html)
+- [In-memory database](https://sqlite.org/inmemorydb.html)
