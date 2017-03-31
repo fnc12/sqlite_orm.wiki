@@ -14,7 +14,7 @@ During making a storage you actually need to specify a database schema. You can 
 Output:
 
 ```
-CREATE TABLE users ( id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL , first_name TEXT NOT NULL , last_name TEXT NOT NULL , birth_date INTEGER NOT NULL , image_url TEXT , type_id INTEGER NOT NULL , gender TEXT NOT NULL );
+CREATE TABLE users ( id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL , first_name TEXT NOT NULL , last_name TEXT NOT NULL , birth_date INTEGER NOT NULL , image_url TEXT , type_id INTEGER NOT NULL );
 CREATE TABLE user_types ( id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL , name TEXT NOT NULL , comment TEXT DEFAULT 'user' NOT NULL );
 ```
 
@@ -53,9 +53,7 @@ auto storage = make_storage("db.sqlite",
                                        make_column("image_url",
                                                    &User::imageUrl),
                                        make_column("type_id",
-                                                   &User::typeId),
-                                       make_column("gender",
-                                                   &User::gender)),
+                                                   &User::typeId)),
                             make_table("user_types",
                                        make_column("id",
                                                    &UserType::id,
