@@ -16,6 +16,6 @@
 - [[primary_key|primary_key]]
 - [[autoincrement|autoincrement]]
 
-# For developers
+# For contributors
 
 - [[statement_finalizer|statement_finalizer]]
