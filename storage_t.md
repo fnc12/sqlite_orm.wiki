@@ -45,7 +45,7 @@ Function name | Description
 [[sync_schema|storage_t::sync_schema]] | Check db schema equality and fix if something is wrong
 [[current_timestamp|storage_t::current_timestamp]] | `SELECT CURRENT_TIMESTAMP`
 [[last_insert_rowid|storage_t::last_insert_rowid]] | `last_insert_rowid()`
-[[view|storage_t::view]] | Get STL compatible object
+[[view|storage_t::view]] | Get STL compatible container
 
 ### Transactions
 
