@@ -19,6 +19,7 @@ Function name |  Description
 Function name | Description
 ---------------| ---------
 [[insert|storage_t::insert]] | `INSERT INTO table (...) VALUES (...)`
+[[replace|storage_t::replace]] | `REPLACE INTO table (...) VALUES (...)`
 [[get_all|storage_t::get_all]] | `SELECT * FROM` with or without conditions
 [[select|storage_t::select]] | `SELECT column FROM` with or without conditions
 [[remove_all|storage_t::remove_all]] | `DELETE * FROM` with or without conditions
