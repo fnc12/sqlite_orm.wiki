@@ -1,4 +1,4 @@
-# How to make storage properly
+# How to make a storage properly
 
 Making storage is a very first line of code from `sqlite_orm` you have to write. Making of a storage is performed using [[make_storage|make_storage]] function call. In this call you have to tell `sqlite_orm` what tables and columns you need to access in runtime and filename where you want to store database or where it is already located if it is. 
 
