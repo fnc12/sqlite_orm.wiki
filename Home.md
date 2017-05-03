@@ -2,7 +2,7 @@
 
 # Tutorials
 
-- [[Making storage|Making storage]]
+- [[Making a storage|Making a storage]]
 
 # Functions
 
