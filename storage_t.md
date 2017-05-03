@@ -14,12 +14,12 @@ Function name |  Description
 [[get_no_throw|storage_t::get_no_throw]] | `SELECT * FROM` by primary key without throwing an exception in not found case
 [[update|storage_t::update]] | `UPDATE` by primary key
 [[remove|storage_t::remove]] | `DELETE * FROM` by primary key 
+[[replace|storage_t::replace]] | `INSERT OR REPLACE` by primary key
 
 ### Non-CRUD
 Function name | Description
 ---------------| ---------
 [[insert|storage_t::insert]] | `INSERT INTO table (...) VALUES (...)`
-[[replace|storage_t::replace]] | `REPLACE INTO table (...) VALUES (...)`
 [[get_all|storage_t::get_all]] | `SELECT * FROM` with or without conditions
 [[select|storage_t::select]] | `SELECT column FROM` with or without conditions
 [[remove_all|storage_t::remove_all]] | `DELETE * FROM` with or without conditions
