@@ -13,7 +13,7 @@ Basic `INSERT` routine. Inserts passed object into a table associated with objec
 
 # Return value
 
-[[Last insert row id|storage_t::last_insert_rowid]].
+[[Last insert row id|storage_t::last_insert_rowid]] as `int`.
 
 # Example
 
