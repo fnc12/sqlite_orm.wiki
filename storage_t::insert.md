@@ -7,9 +7,9 @@ Basic `INSERT` routine. Inserts passed object into a table associated with objec
 
 # Parameters
 
-**class O** is a mapped type you want to insert. 
+**class O** is a mapped type you want to insert. Doesn't have to specified explicitly until you want to insert a subclass object.
 
-**o** object to insert itself. Cause you specify
+**o** object to insert itself. 
 
 # Return value
 
