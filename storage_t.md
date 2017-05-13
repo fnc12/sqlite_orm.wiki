@@ -15,6 +15,7 @@ Function name |  Description
 [[update|storage_t::update]] | `UPDATE` by primary key
 [[remove|storage_t::remove]] | `DELETE * FROM` by primary key 
 [[replace|storage_t::replace]] | `INSERT OR REPLACE` by primary key
+[[update_all|storage_t::update_all]] | `UPDATE` without primary key
 
 ### Non-CRUD
 Function name | Description
