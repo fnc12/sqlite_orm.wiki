@@ -15,12 +15,12 @@ Function name |  Description
 [[update|storage_t::update]] | `UPDATE` by primary key
 [[remove|storage_t::remove]] | `DELETE * FROM` by primary key 
 [[replace|storage_t::replace]] | `INSERT OR REPLACE` by primary key
-[[update_all|storage_t::update_all]] | `UPDATE` without primary key
 
 ### Non-CRUD
 Function name | Description
 ---------------| ---------
 [[insert|storage_t::insert]] | `INSERT INTO table (...) VALUES (...)`
+[[update_all|storage_t::update_all]] | `UPDATE` without primary key
 [[get_all|storage_t::get_all]] | `SELECT * FROM` with or without conditions
 [[select|storage_t::select]] | `SELECT column FROM` with or without conditions
 [[remove_all|storage_t::remove_all]] | `DELETE * FROM` with or without conditions
