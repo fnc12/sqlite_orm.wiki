@@ -4,6 +4,8 @@ void update(const O &o);
 ```
 Update routine. Sets all non primary key fields where primary key is equal. For example if you have class/table with fields/columns [ ID, name, date, type ] then 'name', 'date' and 'type' will be updated in a row where 'ID' is equal. Note that it doesn't matter how your primary key column is named. If you try to update object of a mapped type that has no primary key on schema `std::runtime_error` will be thrown. To update a value without primary key please use [[update_all|storage_t::update_all]] member function instead.
 
+If there is no row with such id nothing will happen. If you want to update or insert row your should call [[replace|storage_t::replace]] member function.
+
 # Parameters
 
 **class O** is an object type. May be not specified explicitly cause it can be deduced by compiler from first parameter.
