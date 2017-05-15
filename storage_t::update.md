@@ -102,5 +102,5 @@ int main(int argc, char **argv) {
 
 # See also
 
-[[update_all|storage_t::update_all]]
-[[replace|storage_t::replace]]
+- [[update_all|storage_t::update_all]]
+- [[replace|storage_t::replace]]
