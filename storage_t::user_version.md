@@ -31,8 +31,6 @@ auto storage = make_storage("unique.sqlite",
                                                    unique()),
                                        make_column("nullable_text",
                                                    &Entry::nullableColumn)));
-storage.sync_schema();
-storage.remove_all<Entry>();
 
 std::cout << "user version = " << storage.user_version() << std::endl;
 storage.user_version(storage.user_version() + 1);
