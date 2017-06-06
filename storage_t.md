@@ -48,6 +48,7 @@ Function name | Description
 [[current_timestamp|storage_t::current_timestamp]] | `SELECT CURRENT_TIMESTAMP`
 [[last_insert_rowid|storage_t::last_insert_rowid]] | `last_insert_rowid()`
 [[view|storage_t::view]] | Get STL compatible container
+[[user_version|storage_t::user_version]] | `PRAGMA user_version`
 
 ### Transactions
 
