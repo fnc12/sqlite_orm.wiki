@@ -20,6 +20,7 @@ Function name |  Description
 Function name | Description
 ---------------| ---------
 [[insert|storage_t::insert]] | `INSERT INTO table (...) VALUES (...)`
+[[insert_range|storage_t::insert_range]] | `INSERT INTO table (...) VALUES (...), (...), (...) ...`
 [[update_all|storage_t::update_all]] | `UPDATE` without primary key
 [[get_all|storage_t::get_all]] | `SELECT * FROM` with or without conditions
 [[select|storage_t::select]] | `SELECT column FROM` with or without conditions
