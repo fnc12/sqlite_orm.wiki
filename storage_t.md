@@ -50,6 +50,7 @@ Function name | Description
 [[last_insert_rowid|storage_t::last_insert_rowid]] | `last_insert_rowid()`
 [[view|storage_t::view]] | Get STL compatible container
 [[user_version|storage_t::user_version]] | `PRAGMA user_version`
+[[table_names|storage_t::table_names]] | Get `std::vector<std::string>` of actual table names in database
 
 ### Transactions
 
