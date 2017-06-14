@@ -15,6 +15,7 @@ Function name |  Description
 [[update|storage_t::update]] | `UPDATE` by primary key
 [[remove|storage_t::remove]] | `DELETE * FROM` by primary key 
 [[replace|storage_t::replace]] | `INSERT OR REPLACE` by primary key
+[[replace_range|storage_t::replace_range]] | `INSERT OR REPLACE` by primary key multiple rows within single query
 
 ### Non-CRUD
 Function name | Description
