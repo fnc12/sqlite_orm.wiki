@@ -18,7 +18,7 @@ None
 
 # Example
 
-```
+```c++
 struct Human {
     int company;
     std::string name;
