@@ -2,7 +2,7 @@
 template<class O, class ...Args>
 void remove_all(Args ...args);
 ```
-Performs `DELETE * FROM table WHERE conditions` query.
+Performs `DELETE * FROM table WHERE conditions` query. You can also use this function to remove a row by `PRIMARY KEY` but there is another function created especially for deleting by `PRIMARY KEY` [[remove|storage_t::remove]].
 
 # Parameters
 
