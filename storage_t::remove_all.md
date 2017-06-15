@@ -1,4 +1,4 @@
-```
+```c++
 template<class O, class ...Args>
 void remove_all(Args ...args);
 ```
