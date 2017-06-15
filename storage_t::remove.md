@@ -9,7 +9,7 @@ If there are no rows with specified id nothing happens cause this is not an erro
 
 If you want to know whether row deleted please use this function with [[changes|storage_t::changes]] function within a transaction.
 
-If you want to `DELETE` rows from a table with custom `WHERE` conditions you have to use [[remove_all|storage_t::remove_all]] function instead.
+If you want to `DELETE` rows from a table with custom `WHERE` conditions or without them (delete all rows) you have to use [[remove_all|storage_t::remove_all]] function instead.
 
 # Parameters
 
