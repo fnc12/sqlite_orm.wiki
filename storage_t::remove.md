@@ -27,6 +27,7 @@ struct Object {
     std::string name;
 };
 
+using namespace sqlite_orm;
 auto storage = make_storage("remove_example.sqlite",
                             make_table("objects",
                                        make_column("id",
