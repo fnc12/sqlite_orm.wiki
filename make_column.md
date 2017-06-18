@@ -33,7 +33,7 @@ Getter function pointer. Must return `const T&`, have 0 arguments and be const.
 
 # Example
 
-```
+```c++
 struct Employee {
     int id;
     std::string name;
