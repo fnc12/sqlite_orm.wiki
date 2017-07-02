@@ -47,6 +47,7 @@ Function name | Description
 [[changes|storage_t::changes]] | `sqlite3_changes()`
 [[total_changes|storage_t::total_changes]] | `sqlite3_total_changes()`
 [[sync_schema|storage_t::sync_schema]] | Check db schema equality and fix if something is wrong
+[[sync_schema_simulate|storage_t::sync_schema_simulate]] | Returns the same result as `sync_schema` does but doesn't perform any changes in the db
 [[current_timestamp|storage_t::current_timestamp]] | `SELECT CURRENT_TIMESTAMP`
 [[last_insert_rowid|storage_t::last_insert_rowid]] | `last_insert_rowid()`
 [[view|storage_t::view]] | Get STL compatible container
@@ -61,3 +62,4 @@ Function name | Description
 [[begin_transaction|storage_t::begin_transaction]] | `BEGIN TRANSACTION`
 [[commit|storage_t::commit]] | `COMMIT`
 [[rollback|storage_t::rollback]] | `ROLLBACK`
+[[transaction_guard|storage_t::transaction_guard]] | Guard class that begins a transaction and rollbacks/commits it on destroy
