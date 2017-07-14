@@ -3,7 +3,7 @@ template<class O>
 int insert(const O &o)
 ```
 
-Basic `INSERT` routine. Inserts passed object into a table associated with object's type. If object with [[primary_key|primary_key]] is passed then the primary key object's field is ignored but id is returned. If you want to insert an object with exact `PRIMARY KEY` you have to use [[replace|storage_t::replace]] instead.
+Basic `INSERT` routine. Inserts passed object into a table associated with object's type. If object with [[primary_key|primary_key]] is passed and table has not `without_rowid` option then the primary key object's field is ignored but id is returned. If you want to insert an object with exact `PRIMARY KEY` you have to use [[replace|storage_t::replace]] instead.
 
 # Parameters
 
