@@ -45,3 +45,9 @@ enum class sync_schema_result {
     dropped_and_recreated,
 };
 ```
+
+# Description
+
+`sync_schema` call can eliminate all your data stored in database that's why you must know how it works if you care about your data. If you want to know what will happen to your tables after `sync_schema` call you can call `sync_schema_simulate` function and check returned value. `sync_schema_simulate` returns same result that `sync_schema` does but doesn't alter any table in fact.
+
+`sync_schema` iterates all tables specified in storage (not in actual database) and compares storage object's schema provided by `make_table` function with actual schema in database.
