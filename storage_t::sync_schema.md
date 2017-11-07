@@ -43,5 +43,5 @@ enum class sync_schema_result {
      *      4. data_type mismatch between table and storage.
      */
     dropped_and_recreated,
-    };
+};
 ```
