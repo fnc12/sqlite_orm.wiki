@@ -45,6 +45,7 @@ Basic class used for interacting with sqlite database engine (libsqlite3). You d
 * [[iterate|storage_t::iterate]] - Get STL compatible container
 * [[user_version|storage_t::user_version]] - `PRAGMA user_version`
 * [[table_names|storage_t::table_names]] - Get `std::vector<std::string>` of actual table names in database
+* [[open_forever|storage_t::open_forever]] - Open database connection and never close it. Useful for multithreaded access
 
 ### Transactions
 
