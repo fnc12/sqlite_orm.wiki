@@ -27,7 +27,7 @@ inline auto initStorage(const std::string &path) {
                                                &Employee::salary)));
 }
 
-typedef decltype(initStorage("")) Storage;
+using Storage = decltype(initStorage(""));
 
 Storage storage = initStorage("storage.sqlite");
 ```
