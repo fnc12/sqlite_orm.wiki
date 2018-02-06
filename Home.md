@@ -3,6 +3,7 @@
 # Tutorials
 
 - [[Making a storage|Making a storage]]
+- [[FAQ|FAQ]]
 
 # Functions
 
