@@ -1,6 +1,4 @@
-# FAQ
-
-1. Storage is created with `auto` type in all the examples. How can I get its' type to keep a storage as a variable?
+# 1. Storage is created with `auto` type in all the examples. How can I get its' type to keep a storage as a variable?
 
 It is easy. First of all you should move making a storage in a separate function with `auto` return type. Next make alias of the result of this function execution.
 ```c++
