@@ -1,0 +1,37 @@
+# FAQ
+
+1. Storage is created with `auto` type in all the examples. How can I get its' type to keep a storage as a variable?
+
+It is easy. First of all you should move making a storage in a separate function with `auto` return type. Next make alias of the result of this function execution.
+```c++
+struct Employee {
+    int id;
+    std::string name;
+    int age;
+    std::string address;
+    double salary;
+};
+
+inline auto initStorage(const std::string &path) {
+    using namespace sqlite_orm;
+    return make_storage(path,
+                        make_table("COMPANY",
+                                   make_column("ID",
+                                               &Employee::id,
+                                               primary_key()),
+                                   make_column("NAME",
+                                               &Employee::name),
+                                   make_column("AGE",
+                                               &Employee::age),
+                                   make_column("ADDRESS",
+                                               &Employee::address),
+                                   make_column("SALARY",
+                                               &Employee::salary)));
+}
+
+typedef decltype(initStorage("")) Storage;
+
+Storage storage = initStorage("storage.sqlite");
+```
+
+Now `Storage` is a type of your custom storage with your schema. Note that if you change schema `Storage` also will have different type. I mean there is no common `storage_t` type cause `storage_t` is templated just like `std::vector`: `std::vector<int>` ≠ `std::vector<char>`. Please consider `inline` in `initStorage` declaration. It is important cause otherwise compilation may fail with `duplicate symbols` error.
