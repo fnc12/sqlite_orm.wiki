@@ -32,4 +32,4 @@ typedef decltype(initStorage("")) Storage;
 Storage storage = initStorage("storage.sqlite");
 ```
 
-Now `Storage` is a type of your custom storage with your schema. Note that if you change schema `Storage` also will have different type. I mean there is no common `storage_t` type cause `storage_t` is templated just like `std::vector`: `std::vector<int>` ≠ `std::vector<char>`. Please consider `inline` in `initStorage` declaration. It is important cause otherwise compilation may fail with `duplicate symbols` error.
+Now `Storage` is a type of your custom storage with your schema. Note that if you change schema `Storage` also will have different type. I mean there is no common `storage_t` type cause `storage_t` is templated just like `std::vector`: `std::vector<int>` ≠ `std::vector<char>`. Please consider `inline` in `initStorage` declaration. It is important cause otherwise compilation may fail with `duplicate symbols` error. Also please check [update example](https://github.com/fnc12/sqlite_orm/blob/master/examples/update.cpp) for more detailed code.
