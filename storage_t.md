@@ -58,4 +58,5 @@ Basic class used for interacting with sqlite database engine (libsqlite3). You d
 
 #### pragma_t
 
-* [[user_version |storage_t::pragma_t::user_version]] - `PRAGMA user_version`
+* [[user_version|storage_t::pragma_t::user_version]] - `PRAGMA user_version`
+* [[synchronous|storage_t::pragma_t::synchronous]] - `PRAGMA synchronous`
