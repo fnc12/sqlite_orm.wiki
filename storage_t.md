@@ -43,7 +43,6 @@ Basic class used for interacting with sqlite database engine (libsqlite3). You d
 * [[current_timestamp|storage_t::current_timestamp]] - `SELECT CURRENT_TIMESTAMP`
 * [[last_insert_rowid|storage_t::last_insert_rowid]] - `last_insert_rowid()`
 * [[iterate|storage_t::iterate]] - Get STL compatible container
-* [[user_version|storage_t::user_version]] - `PRAGMA user_version`
 * [[table_names|storage_t::table_names]] - Get `std::vector<std::string>` of actual table names in database
 * [[open_forever|storage_t::open_forever]] - Open database connection and never close it. Useful for multithreaded access
 
@@ -54,3 +53,9 @@ Basic class used for interacting with sqlite database engine (libsqlite3). You d
 * [[commit|storage_t::commit]] - `COMMIT`
 * [[rollback|storage_t::rollback]] - `ROLLBACK`
 * [[transaction_guard|storage_t::transaction_guard]] - Guard class that begins a transaction and rollbacks/commits it on destroy
+
+### Child classes
+
+#### pragma_t
+
+* [[user_version |storage_t::pragma_t::user_version]] - `PRAGMA user_version`
