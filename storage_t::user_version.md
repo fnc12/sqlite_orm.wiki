@@ -32,7 +32,7 @@ auto storage = make_storage("unique.sqlite",
                                        make_column("nullable_text",
                                                    &Entry::nullableColumn)));
 
-std::cout << "user version = " << storage.user_version() << std::endl;
-storage.user_version(storage.user_version() + 1);
-std::cout << "new user version = " << storage.user_version() << std::endl;
+std::cout << "user version = " << storage.pragma.user_version() << std::endl;
+storage.pragma.user_version(storage.pragma.user_version() + 1);
+std::cout << "new user version = " << storage.pragma.user_version() << std::endl;
 ```
