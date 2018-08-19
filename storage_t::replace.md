@@ -21,11 +21,8 @@ struct Object {
 
 auto storage = make_storage("test_replace.sqlite",
                             make_table("objects",
-                                       make_column("id",
-                                                   &Object::id,
-                                                   primary_key()),
-                                       make_column("name",
-                                                   &Object::name)));
+                                       make_column("id", &Object::id, primary_key()),
+                                       make_column("name", &Object::name)));
 
 storage.sync_schema();
 
