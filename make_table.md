@@ -1,6 +1,6 @@
 ```
 template<class ...Cs>
-table<Cs...> make_table(const std::string &name, Cs ...args)
+internal::table<Cs...> make_table(const std::string &name, Cs ...args)
 ```
 Create table object used as [[make_storage|make_storage]] function argument.
 
