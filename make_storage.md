@@ -1,6 +1,6 @@
 ```
 template<class ...Ts>
-storage_t<Ts...> make_storage(const std::string &filename, Ts ...tables);
+internal::storage_t<Ts...> make_storage(const std::string &filename, Ts ...tables);
 ```
 Creates storage object for further interacting with your sqlite3 database.
 
