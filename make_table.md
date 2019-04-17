@@ -1,4 +1,4 @@
-```
+```c++
 template<class ...Cs>
 internal::table<Cs...> make_table(const std::string &name, Cs ...args)
 ```
@@ -18,7 +18,7 @@ Columns pack created with [[make_column|make_column]].
 
 # Example
 
-```
+```c++
 struct Employee {
     int id;
     std::string name;
