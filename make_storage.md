@@ -14,7 +14,7 @@ Tables pack you need to be managed by library created with [[make_column|make_co
 
 # Return value
 
-`storage_t<Ts...>` instance.
+`internal::storage_t<Ts...>` instance.
 
 # Example
 
