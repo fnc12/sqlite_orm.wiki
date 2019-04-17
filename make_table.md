@@ -2,7 +2,7 @@
 template<class ...Cs>
 internal::table<Cs...> make_table(const std::string &name, Cs ...args)
 ```
-Create table object used as [[make_storage|make_storage]] function argument.
+Create table result is used as [[make_storage|make_storage]] function argument.
 
 # Parameters
 
