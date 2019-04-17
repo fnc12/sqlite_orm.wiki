@@ -139,6 +139,6 @@ If we need to add a new table we need to write even more lines:
     
     Storage explicitPersonStorage = std::move(autoPersonStorage);
 ```
-So type is too long. You can take it or leave it. Is there a way to make it better? Yes. One make a class like `std::any` - `any_storage` which will have `get_all`, `get`, `update`, `select` etc functions with dynamic storage binding. Disadvantage of it - if you call `myAnyStorage.get<MyClass>(objectId);` if `MyClass` is not mapped we will be unable to get compile time error - only runtime. By advantage is that `AnyStorage` will not be template class. 
+So type is too long. Is there a way to make it better? Yes. One make a class like `std::any` - `any_storage` which will have `get_all`, `get`, `update`, `select` etc functions with dynamic storage binding. Disadvantage of it - if you call `myAnyStorage.get<MyClass>(objectId);` if `MyClass` is not mapped we will be unable to get compile time error - only runtime. By advantage is that `AnyStorage` will not be template class. 
 *Note*: classes and functions from `sqlite_orm::internal` namespace are not public so they compatibility may be broken in any version. Please be careful.
 If you have any question feel free to post an issue [here](https://github.com/fnc12/sqlite_orm/issues)
