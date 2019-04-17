@@ -1,4 +1,4 @@
-```
+```c++
 template<class ...Ts>
 internal::storage_t<Ts...> make_storage(const std::string &filename, Ts ...tables);
 ```
@@ -18,7 +18,7 @@ Tables pack you need to be managed by library created with [[make_column|make_co
 
 # Example
 
-```
+```c++
 struct Employee {
     int id;
     std::string name;
