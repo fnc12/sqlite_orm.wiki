@@ -7,4 +7,22 @@ This is a very beginning of defining a code style of the lib
 6) public functions are named just like classes: `begin`, `make_table`, `bind`
 7) every `#include` from stdlib must have a list of functions/classes from it which are used in a current source file. These lists must be actual to keep includes in actual state and remove excess once they are not required: `#include <string>   //  std::string`, `#include <cstddef>  //  std::nullptr_t`, `#include <algorithm>    //  std::find_if`
 8) don't write constructors which can be replaced with initializer list constructors - less code -> same result
-9) don't make member field private/protected with single lined getter/setter - make a public field instead. Once you need logic - you'll make a refactoring. Least of getters and setters require logic but single field logic increases from one line to seven
+9) don't make member field private/protected with single lined getter/setter - make a public field instead. Once you need logic in setter or getter - then make a refactoring, move to private/protected and add getter and setter. Least of getters and setters require logic but single field logic increases code from one line to seven:
+```c++
+public:
+    int myField = 0;
+```
+vs
+```c++
+private:
+    int myField = 0;
+public:
+    int getMyField() const {
+        return this->myField;
+    }
+
+    void setMyField(int value) {
+        this->myField = value;
+    }
+```
+10) always use `this` while accessing member fields and member functions cause it makes reading complicated template code easier
