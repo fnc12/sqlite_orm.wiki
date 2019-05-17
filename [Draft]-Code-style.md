@@ -32,4 +32,5 @@ int* a, b;
 ```
 doesn't declare two pointers but one pointer and one `int`.
 Same for return type of functions
+
 12) Place curly braces always after `if`, `for`, `while` and `do` operators even if body contains one line - someone may add line after you and forget to place curly braces and you'll get incorrect behavior which probably compiles well
