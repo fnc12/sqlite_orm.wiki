@@ -26,3 +26,8 @@ public:
     }
 ```
 10) always use `this` while accessing member fields and member functions cause it makes reading complicated template code easier
+11) use `std::string &str` instead of `std::string& str` cause `&` and `*` are not a part of a type:
+```c++
+int* a, b;
+```
+doesn't declare two pointers but one pointer and one `int`.
