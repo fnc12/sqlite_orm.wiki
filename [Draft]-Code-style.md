@@ -31,3 +31,4 @@ public:
 int* a, b;
 ```
 doesn't declare two pointers but one pointer and one `int`.
+Same for return type of functions
