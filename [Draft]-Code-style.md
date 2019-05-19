@@ -35,3 +35,4 @@ Same for return type of functions
 
 12) Place curly braces always after `if`, `for`, `while` and `do` operators even if body contains one line - someone may add line after you and forget to place curly braces and you'll get incorrect behavior which probably compiles well
 13) Avoid using C macros - macros make compilation complicated especially when the project is large and has a lot of third party libs
+14) Use `enum class` always instead of legacy enum - `enum class` allows making a clearer code
