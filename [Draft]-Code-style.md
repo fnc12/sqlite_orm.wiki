@@ -37,3 +37,4 @@ Same for return type of functions
 13) Avoid using C macros - macros make compilation complicated especially when the project is large and has a lot of third party libs
 14) Use `enum class` always instead of legacy enum - `enum class` allows making a clearer code
 15) Prefer reference if you need to pass/storage non-nullable variable instead of pointer - pointer is nullable and can be null but reference cannot
+16) Write `#pragma once` at the beginning of every header file. Don't use `#ifndef` include guards cause they look huger and do the same thing and `#pragma once` is supported by most popular compilers
