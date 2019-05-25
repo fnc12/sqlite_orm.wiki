@@ -38,3 +38,4 @@ Same for return type of functions
 14) Use `enum class` always instead of legacy enum - `enum class` allows making a clearer code
 15) Prefer reference if you need to pass/storage non-nullable variable instead of pointer - pointer is nullable and can be null but reference cannot
 16) Write `#pragma once` at the beginning of every header file. Don't use `#ifndef` include guards cause they look huger and do the same thing and `#pragma once` is supported by most popular compilers
+17) Write explicit capture in all lambdas `[this, &index, stmt]` instead of implicit `[=]` or `[&]` cause sometimes Visual C++ can't compile well this code
