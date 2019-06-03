@@ -39,3 +39,4 @@ Same for return type of functions
 15) Prefer reference if you need to pass/storage non-nullable variable instead of pointer - pointer is nullable and can be null but reference cannot
 16) Write `#pragma once` at the beginning of every header file. Don't use `#ifndef` include guards cause they look huger and do the same thing and `#pragma once` is supported by most popular compilers
 17) Write explicit capture in all lambdas `[this, &index, stmt]` instead of implicit `[=]` or `[&]` cause sometimes Visual C++ can't compile well this code
+18) Never use `using namespace ...` within a namespace scope or in the global score in headers. Use it within function/class scope only. Including this lib must not create name collisions with other code in project
