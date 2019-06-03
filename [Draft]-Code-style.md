@@ -40,3 +40,4 @@ Same for return type of functions
 16) Write `#pragma once` at the beginning of every header file. Don't use `#ifndef` include guards cause they look huger and do the same thing and `#pragma once` is supported by most popular compilers
 17) Write explicit capture in all lambdas `[this, &index, stmt]` instead of implicit `[=]` or `[&]` cause sometimes Visual C++ can't compile well this code
 18) Never use `using namespace ...` within a namespace scope or in the global score in headers. Use it within function/class scope only. Including this lib must not create name collisions with other code in project
+19) Don't write code inside comments - use comments for some human readable description not for code 'disabling'. If you need to 'disable' some code lines just remove them - you can revert changes with git at any time.
