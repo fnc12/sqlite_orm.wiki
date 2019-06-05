@@ -14,9 +14,9 @@ Select * by id routine. This is a basic function for CRUD get by id.
 
 **class O** is a mapped type you expect to return. Must be specified explicitly.
 
-**class ...Ids** primary key classes. Sqlite expects int as id but you can use string if you like. Pack is used for composite key. Pass a single id if you have only one primary key. You have not to specify this template arguments explicitly cause they are deduced from function arguments 
+**class ...Ids** primary key classes. Sqlite expects int as id but you can use string or any other class that can be used as a column type if you like. Pack is used for composite key. Pass a single id if you have only one primary key. You have not to specify this template arguments explicitly cause they are deduced from function arguments 
 
-(1) `ids` id(s) of object you expect to return. Note that column may have any name (not "id") but it must have `PRIMARY KEY` option in the storage and in the db (or composite key in case more than 1 primary keys). It is enough to specify [[primary_key|primary_key]] in [[make_column|make_column]] and call [[sync_schema|storage_t::sync_schema]] to meet this conditions.
+(1) `ids` id(s) of object you expect to return. Note that column may have any name (not "id") but it must have `PRIMARY KEY` option in the storage and in the db (or composite key in case more than 1 primary keys). It is enough to specify [[primary_key|primary_key]] in [[make_column|make_column]] and call [[sync_schema|storage_t::sync_schema]] to meet this condition.
 
 # Return value
 
