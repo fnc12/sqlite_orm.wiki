@@ -1,6 +1,6 @@
 This is a very beginning of defining a code style of the lib
 * Use `using` instead of `typedef` - `using` is more readable
-* Class can have `super` alias in its' score only to its' superclass. Otherwise give it a different name
+* Class can have `super` alias in its' scope only to its' superclass. Otherwise give it a different name
 * Curly braces after `if`, `for` and `while` must be put on the same line not on the next one - same code less lines
 * All classes/structs are named with lowercase with underscore just like std's ones - one of `sqlite_orm`'s goals is to look like it is a part of stdlib: `storage_t`, `table_type`, `statement_binder`
 * private variables are named with camelcase: `needQuotes`, `compositeKeyColumnNames`
