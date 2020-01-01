@@ -68,3 +68,8 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |datetime|master ✅|
 |julianday|master ✅|
 |strftime|none ⛔️|
+
+### External links
+* [Core functions in SQLite](https://www.sqlite.org/lang_corefunc.html)
+* [Date and time functions in SQLite](https://www.sqlite.org/lang_datefunc.html)
+* [Aggregate functions in SQLite](https://www.sqlite.org/lang_aggfunc.html)
