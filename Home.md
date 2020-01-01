@@ -15,6 +15,10 @@
 
 - [[storage_t|storage_t]]
 
+# Features
+
+- [[Core/aggregate functions|Core/aggregate functions]]
+
 # For contributors
 
 - [[statement_finalizer|statement_finalizer]]
