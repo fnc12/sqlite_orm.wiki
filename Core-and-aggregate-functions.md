@@ -70,6 +70,6 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |strftime|none ⛔️|
 
 ### External links
+* [Aggregate functions in SQLite](https://www.sqlite.org/lang_aggfunc.html)
 * [Core functions in SQLite](https://www.sqlite.org/lang_corefunc.html)
 * [Date and time functions in SQLite](https://www.sqlite.org/lang_datefunc.html)
-* [Aggregate functions in SQLite](https://www.sqlite.org/lang_aggfunc.html)
