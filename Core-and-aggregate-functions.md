@@ -23,7 +23,7 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |char|master ✅|
 |coalesce|master ✅|
 |glob|master ✅|
-|hex|none ⛔️|
+|hex|dev ⚠️|
 |ifnull|none ⛔️|
 |instr|none ⛔️|
 |last_insert_rowid|none ⛔️|
