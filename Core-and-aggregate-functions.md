@@ -7,12 +7,12 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 
 |Name|Availability|
 |---|---|
-|AVG|master ✅|
-|COUNT|master ✅|
-|MAX|master ✅|
-|MIN|master ✅|
-|SUM|master ✅|
-|GROUP_CONCAT|master ✅|
+|avg|master ✅|
+|count|master ✅|
+|max|master ✅|
+|min|master ✅|
+|sum|master ✅|
+|group_concat|master ✅|
 
 ### Core functions
 
