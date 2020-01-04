@@ -38,7 +38,7 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |min|master ✅|
 |nullif|none ⛔️|
 |printf|none ⛔️|
-|quote|none ⛔️|
+|quote|dev ⚠️|
 |random|master ✅|
 |randomblob|none ⛔️|
 |replace|none ⛔️|
