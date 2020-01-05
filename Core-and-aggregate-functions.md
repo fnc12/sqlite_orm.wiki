@@ -40,7 +40,7 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |printf|none ⛔️|
 |quote|dev ⚠️|
 |random|master ✅|
-|randomblob|none ⛔️|
+|randomblob|dev ⚠️|
 |replace|none ⛔️|
 |round|none ⛔️|
 |rtrim|master ✅|
