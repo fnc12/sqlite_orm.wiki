@@ -17,7 +17,7 @@
 
 # Features
 
-- [[Core & aggregate functions|Core-and-aggregate-functions]]
+- [[Core, aggregate & date functions|Core,-aggregate-and-date-functions]]
 
 # For contributors
 
