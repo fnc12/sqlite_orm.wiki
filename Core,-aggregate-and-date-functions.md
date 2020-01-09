@@ -41,7 +41,7 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |quote|dev ⚠️|
 |random|master ✅|
 |randomblob|dev ⚠️|
-|replace|none ⛔️|
+|replace|dev ⚠️|
 |round|none ⛔️|
 |rtrim|master ✅|
 |soundex|none ⛔️|
