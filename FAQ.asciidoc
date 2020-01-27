@@ -129,6 +129,9 @@ If we need to add a new table we need to write even more lines:
                                                      make_column("person", &Responsible::person_fid),
                                                      make_column("percentage", &Responsible::percentage)));
     
+    template<class O, class T, class ...Op>
+    using Column = internal::column_t<O, T, const T& (O::*)() const, void (O::*)(T), Op...>;
+
     using Storage = internal::storage_t<
     internal::table_t<Person,
     Column<Person, decltype(Person::id), constraints::primary_key_t<>>,
