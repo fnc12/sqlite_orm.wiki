@@ -62,6 +62,9 @@ We changed arguments list from `int, std::string` to `int` in lambda body and we
                                                      make_column("first_name", &Person::firstName),
                                                      make_column("last_name", &Person::lastName)));
     
+    template<class O, class T, class ...Op>
+    using Column = internal::column_t<O, T, const T& (O::*)() const, void (O::*)(T), Op...>;
+
     using Storage = internal::storage_t<internal::table_t<Person,
     Column<Person, decltype(Person::id), constraints::primary_key_t<>>,
     Column<Person, decltype(Person::firstName)>,
