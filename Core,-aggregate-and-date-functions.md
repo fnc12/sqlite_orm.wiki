@@ -67,7 +67,7 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |time|dev ⚠️|
 |datetime|master ✅|
 |julianday|master ✅|
-|strftime|none ⛔️|
+|strftime|dev ⚠️|
 
 ### External links
 * [Aggregate functions in SQLite](https://www.sqlite.org/lang_aggfunc.html)
