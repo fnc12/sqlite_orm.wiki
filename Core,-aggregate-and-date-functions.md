@@ -23,9 +23,9 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |char|master ✅|
 |coalesce|master ✅|
 |glob|master ✅|
-|hex|dev ⚠️|
+|hex|master ✅|
 |ifnull|none ⛔️|
-|instr|dev ⚠️|
+|instr|master ✅|
 |last_insert_rowid|none ⛔️|
 |length|master ✅|
 |like|master ✅|
@@ -38,13 +38,13 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |min|master ✅|
 |nullif|none ⛔️|
 |printf|none ⛔️|
-|quote|dev ⚠️|
+|quote|master ✅|
 |random|master ✅|
-|randomblob|dev ⚠️|
-|replace|dev ⚠️|
-|round|dev ⚠️|
+|randomblob|master ✅|
+|replace|master ✅|
+|round|master ✅|
 |rtrim|master ✅|
-|soundex|dev ⚠️|
+|soundex|master ✅|
 |sqlite_compileoption_get|none ⛔️|
 |sqlite_compileoption_used|none ⛔️|
 |sqlite_offset|none ⛔️|
@@ -64,10 +64,10 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |Name|Availability|
 |---|---|
 |date|master ✅|
-|time|dev ⚠️|
+|time|master ✅|
 |datetime|master ✅|
 |julianday|master ✅|
-|strftime|dev ⚠️|
+|strftime|master ✅|
 
 ### External links
 * [Aggregate functions in SQLite](https://www.sqlite.org/lang_aggfunc.html)
