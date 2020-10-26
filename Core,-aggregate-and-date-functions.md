@@ -53,7 +53,7 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |substr|master ✅|
 |total_changes|none ⛔️|
 |trim|master ✅|
-|typeof|none ⛔️|
+|typeof|dev ⚠️|
 |unicode|dev ⚠️|
 |unlikely|none ⛔️|
 |upper|master ✅|
