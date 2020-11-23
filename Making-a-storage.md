@@ -74,7 +74,7 @@ If you need to add some constraints to column like `PRIMARY KEY`, `AUTOINCREMENT
 
 ### Hint
 ```
-Once C++17 with `std::optional` becomes stable it's gonna be added as one more nullable type to the lib.
+`std::optional` is supported if you enable compilation flag `SQLITE_ORM_OPTIONAL_SUPPORTED` and enable C++17 or higher.
 ```
 
 Once storage created it is the best time to add/extract some data to/from it. But don't forget to keep schemas synchronized. If you don't want to use any SQLite client at all just `sqlite_orm` you can just call [[sync_schema|sync_schema]] right after storage is created and it will create missing tables and fix any mismatches.
