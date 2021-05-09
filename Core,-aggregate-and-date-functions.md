@@ -25,6 +25,7 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |glob|master ✅|
 |hex|master ✅|
 |ifnull|none ⛔️|
+|iif|none ⛔️|
 |instr|master ✅|
 |last_insert_rowid|dev ⚠️|
 |length|master ✅|
