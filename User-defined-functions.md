@@ -14,7 +14,7 @@ Current page describes scalar and aggregate functions. Window functions are not 
 Scalar and aggregate functions have the same syntax but aggregate has a state which is stored between calls. E.g.: `ABS` is a scalar function but `SUM` is an aggregate one. What is the difference? When you call a function with a column as function argument with N rows in specified column scalar function is called N times and returns N values. Aggregate function is also called N times but the result is only one: the sum of all N values. And during evaluating result of query call function `SUM` will have aggregate state which will contain sum and will increment it on every call. Scalar functions do not have opportunity of having such a state. So scalar functions are pure functions.
 </details>
 
-Also user defined functions can have constant amount of arguments of variadic.
+Also user defined functions can have constant amount of arguments or variadic.
 
 ## Scalar functions
 
