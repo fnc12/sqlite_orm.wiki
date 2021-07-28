@@ -151,7 +151,7 @@ struct ArithmeticMeanFunction {
     }
 };
 ```
-Please consider `operator()` code. One can iterate `arg_values` with for loop and as every element of `arg_values` whether it is integer or float. More info about `arg_values` here.
+Please consider `operator()` code. One can iterate `arg_values` with for loop and check every element of `arg_values` whether it is integer or float. More info about `arg_values` here.
 
 ## Deleting functions
 
