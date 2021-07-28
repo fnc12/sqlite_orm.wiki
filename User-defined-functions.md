@@ -54,7 +54,7 @@ storage.create_scalar_function<SignFunction>();
 ```
 Note that `create_scalar_function` can be called at any time does not matter whether inner connection state is open or no.
 
-Then you need to write `func<SignFunction>(...)` right where you want to call `SIGN`. E.g. to write
+Then you need to write `func<SignFunction>(...)` right where you want to call `SIGN`. E.g. to call
 ```sql
 SELECT SIGN(5)
 ```
