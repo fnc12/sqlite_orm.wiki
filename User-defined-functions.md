@@ -1,3 +1,5 @@
+### Version available: v1.7
+
 SQLite3 has a very powerful feature which allows defining new functions bound to user C/C++ code. `sqlite_orm` also has this feature support.
 There are three types of functions that can be bound:
 
