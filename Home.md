@@ -10,6 +10,7 @@
 - [[make_storage|make_storage]]
 - [[make_table|make_table]]
 - [[make_column|make_column]]
+- [[values|values]]
 
 # Classes
 
