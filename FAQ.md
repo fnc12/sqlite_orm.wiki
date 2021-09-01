@@ -1,4 +1,6 @@
-## 1. Storage is created with `auto` type in all the examples. How can I get its' type to keep a storage as a variable?
+<details>
+<summary>1. Storage is created with `auto` type in all the examples. How can I get its' type to keep a storage as a variable?</summary>
+<br>
 
 There are two ways of doing it: quick & binary fat and slow & size effective
 
@@ -149,4 +151,21 @@ If we need to add a new table we need to write even more lines:
 ```
 So type is too long. Is there a way to make it better? Yes. One make a class like `std::any` - `any_storage` which will have `get_all`, `get`, `update`, `select` etc functions with dynamic storage binding. Disadvantage of it - if you call `myAnyStorage.get<MyClass>(objectId);` if `MyClass` is not mapped we will be unable to get compile time error - only runtime. By advantage is that `AnyStorage` will not be template class. 
 *Note*: classes and functions from `sqlite_orm::internal` namespace are not public so they compatibility may be broken in any version. Please be careful.
+</details>
+
+<details>
+<summary>2. I'd like to access `sqlite3*` handle of my database. How can I do it?</summary>
+<br>
+
+Class `storage_t` has `on_open` of type `std::function<void(sqlite3*)>` member which can be assigned with lambda function like this:
+```c++
+auto storage = make_storage(...);
+storage.on_open = [](sqlite3 *db) {
+    // do whatever you want except database closing
+};
+```
+
+`on_open` called every time storage opens a database. If you call `storage.open_forever()` then `on_open` will be called at once and only once. Initially `on_open` is designed for encrypted databases not for database connection lifetime management. So if you call `sqlite3_close(db);` inside `on_open` callback then it will lead to two calls of `sqlite3_close` with the same database handle cause storage must manage connection lifetime not client. But if you call something like `SELECT` right inside `on_open` it will fail nothing despite this API was not designed for it.
+</details>
+
 If you have any question feel free to post an issue https://github.com/fnc12/sqlite_orm/issues[here]
