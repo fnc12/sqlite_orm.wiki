@@ -20,6 +20,7 @@
 
 - [[Core, aggregate & date functions|Core,-aggregate-and-date-functions]]
 - [[User defined functions|User defined functions]]
+- [[Raw INSERT|Raw-insert]]
 
 # For contributors
 
