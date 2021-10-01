@@ -40,6 +40,17 @@ will be
 storage.insert(into<Singer>(), 
                default_values());
 ```
+And one of the most powerful abilities of raw insert feature:
+```sql
+INSERT INTO artists_backup 
+SELECT ArtistId, Name
+FROM artists;
+```
+will be
+```c++
+storage.insert(into<ArtistBackup>(),
+               select(columns(&Artist::id, &Artist::name)));
+```
 
 One can use raw insert prepared statement also:
 ```c++
