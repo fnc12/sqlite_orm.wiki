@@ -24,4 +24,5 @@
 
 # For contributors
 
+- [[Contribution guide|Contribution guide]]
 - [[statement_finalizer|statement_finalizer]]
