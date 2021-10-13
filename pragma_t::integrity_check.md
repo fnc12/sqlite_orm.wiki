@@ -14,7 +14,7 @@ R integrity_check(int n);
 template<class R, class T>
 R integrity_check(T table_name);
 ```
-`integrity_check` function is used to call [`PRAGMA integrity_check`](https://www.sqlite.org/pragma.html#pragma_integrity_check). Originally SQLite has three options to call `integrity_check`:
+`integrity_check` is a member function of [[pragma_t|internal::pragma_t]] class and is used to call [`PRAGMA integrity_check`](https://www.sqlite.org/pragma.html#pragma_integrity_check). Originally SQLite has three options to call `integrity_check`:
 * `PRAGMA integrity_check`
 * `PRAGMA integrity_check(N)`
 * `PRAGMA integrity_check(TABLENAME)`
