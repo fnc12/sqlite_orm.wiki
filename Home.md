@@ -14,7 +14,7 @@
 
 # Classes
 
-- [[storage_t|storage_t]]
+- [[storage_t|internal::storage_t]]
 
 # Features
 
