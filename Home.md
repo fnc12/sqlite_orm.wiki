@@ -15,6 +15,7 @@
 # Classes
 
 - [[storage_t|internal::storage_t]]
+- [[pragma_t|internal::pragma_t]]
 
 # Features
 
