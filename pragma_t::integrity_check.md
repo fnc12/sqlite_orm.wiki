@@ -1,4 +1,3 @@
-# pragma_t::integrity_check
 (1)
 ```c++
 template<class R = std::string>
