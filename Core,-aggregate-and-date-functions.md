@@ -72,6 +72,41 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |julianday|master ✅|
 |strftime|master ✅|
 
+### Math functions
+
+|Name|Availability|
+|---|---|
+|acos|dev ⚠️|
+|acosh|dev ⚠️|
+|asin|dev ⚠️|
+|asinh|dev ⚠️|
+|atan|dev ⚠️|
+|atan2|dev ⚠️|
+|atanh|dev ⚠️|
+|ceil|dev ⚠️|
+|ceiling|dev ⚠️|
+|cos|dev ⚠️|
+|cosh|dev ⚠️|
+|degrees|dev ⚠️|
+|exp|dev ⚠️|
+|floor|dev ⚠️|
+|ln|dev ⚠️|
+|log|dev ⚠️|
+|log10|dev ⚠️|
+|log|dev ⚠️|
+|log2|dev ⚠️|
+|mod|dev ⚠️|
+|pi|dev ⚠️|
+|pow|dev ⚠️|
+|power|dev ⚠️|
+|radians|dev ⚠️|
+|sin|dev ⚠️|
+|sinh|dev ⚠️|
+|sqrt|dev ⚠️|
+|tan|dev ⚠️|
+|tanh|dev ⚠️|
+|trunc|dev ⚠️|
+
 ### External links
 * [Aggregate functions in SQLite](https://www.sqlite.org/lang_aggfunc.html)
 * [Core functions in SQLite](https://www.sqlite.org/lang_corefunc.html)
