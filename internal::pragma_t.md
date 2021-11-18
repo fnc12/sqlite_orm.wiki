@@ -17,3 +17,4 @@ storage.pragma.busy_timeout(500);
 * [[user_version|pragma_t::user_version]]
 * [[auto_vacuum|pragma_t::auto_vacuum]]
 * [[integrity_check|pragma_t::integrity_check]]
+* [[application_id|pragma_t::application_id]]
