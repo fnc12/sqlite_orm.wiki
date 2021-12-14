@@ -14,7 +14,7 @@ VALUES(5, 'Little Mix')
 ```
 will be
 ```c++
-storage.insert(into<User>, 
+storage.insert(into<User>(), 
                columns(&User::id, &User::name), 
                values(std::make_tuple(5, "Little Mix")));
 ```
