@@ -11,11 +11,23 @@
 - [[make_table|make_table]]
 - [[make_column|make_column]]
 - [[values|values]]
+- [[get_orm_error_category|get_orm_error_category]]
+- [[get_sqlite_error_category|get_sqlite_error_category]]
+- [[generated_always_as|generated_always_as]]
+- [[as|as]]
+- [[foreign_key|foreign_key]]
+- [[unique|unique]]
+- [[primary_key|primary_key]]
+- [[default_value|default_value]]
+- [[check|check]]
 
 # Classes
 
 - [[storage_t|internal::storage_t]]
 - [[pragma_t|internal::pragma_t]]
+- [[orm_error_category|orm_error_category]]
+- [[sqlite_error_category|sqlite_error_category]]
+- [[type_printer|type_printer]]
 
 # Features
 
