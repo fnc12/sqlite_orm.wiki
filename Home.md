@@ -34,6 +34,7 @@
 - [[Built in functions: core, aggregate, date&time and math functions|Built in functions]]
 - [[User defined functions|User defined functions]]
 - [[Raw INSERT|Raw-insert]]
+- [[Triggers|Triggers]]
 
 # For contributors
 
