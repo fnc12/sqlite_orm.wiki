@@ -8,9 +8,13 @@ python third_party/amalgamate/amalgamate.py -c third_party/amalgamate/config.jso
 ```
 This will regenerate `sqlite_orm.h` from your version of sources from `dev` folder;
 
-3) Don't forget to apply code formatting after you generated `sqlite_orm.h`. You can do it using a command below:
+3) Don't forget to apply code formatting after you generated `sqlite_orm.h`. You can do it using a command below on UNIX OS:
 ```sh
 clang-format -i -style=file include/sqlite_orm/*.h tests/*.cpp tests/*/*.cpp dev/*.h dev/*/*.h tests/*/*.h examples/*.cpp examples/*/src/*.cpp
+```
+and using a command below on Windows using PowerShell:
+```powershell
+foreach ($f in get-childitem -path .\ -file -recurse | where {$_.extension -in ".h", ".cpp"}) { clang-format -i -style=file $f.fullname }
 ```
 To do it you must have `clang-format` v13 installed on your machine. To check your `clang-format` version run `clang-format --version`;
 
