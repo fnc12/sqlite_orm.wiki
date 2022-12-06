@@ -27,7 +27,7 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |ifnull|dev ⚠️|
 |iif|none ⛔️|
 |instr|master ✅|
-|last_insert_rowid|dev ⚠️|
+|last_insert_rowid|master ✅|
 |length|master ✅|
 |like|master ✅|
 |likelihood|none ⛔️|
@@ -54,10 +54,10 @@ Here you can find tables with functions in SQLite and their `sqlite_orm` availab
 |sqlite_version|none ⛔️|
 |substr|master ✅|
 |substring|none ⛔️|
-|total_changes|dev ⚠️|
+|total_changes|master ✅|
 |trim|master ✅|
-|typeof|dev ⚠️|
-|unicode|dev ⚠️|
+|typeof|master ✅|
+|unicode|master ✅|
 |unlikely|none ⛔️|
 |upper|master ✅|
 |zeroblob|master ✅|
