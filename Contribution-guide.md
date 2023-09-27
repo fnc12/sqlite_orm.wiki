@@ -10,7 +10,7 @@ This will regenerate `sqlite_orm.h` from your version of sources from `dev` fold
 
 3) Don't forget to apply code formatting after you generated `sqlite_orm.h`. You can do it using a command below on UNIX OS:
 ```sh
-clang-format -i -style=file include/sqlite_orm/*.h tests/*.cpp tests/*/*.cpp dev/*.h dev/*/*.h tests/*/*.h examples/*.cpp examples/*/src/*.cpp
+clang-format -i -style=file include/sqlite_orm/*.h tests/*.cpp tests/*/*.cpp tests/*/*/*.cpp dev/*.h dev/*/*.h tests/*/*.h examples/*.cpp examples/*/src/*.cpp
 ```
 and using a command below on Windows using PowerShell:
 ```powershell
