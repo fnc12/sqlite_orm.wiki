@@ -16,7 +16,7 @@ and using a command below on Windows using PowerShell:
 ```powershell
 foreach ($f in get-childitem -path .\ -file -recurse | where {$_.extension -in ".h", ".cpp"}) { clang-format -i -style=file $f.fullname }
 ```
-To do it you must have `clang-format` v16 installed on your machine. To check your `clang-format` version run `clang-format --version`;
+To do it you must have `clang-format` v19 installed on your machine. To check your `clang-format` version run `clang-format --version`;
 
 4) After these steps are done make a commit and a pull request. Wait for CI build to complete and review is done. After that maintainer will merge your PR manually. This repo does not have automatic merge.
 
